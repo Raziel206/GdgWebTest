@@ -231,10 +231,7 @@ export function MemberPortalPage() {
 
         <div className="mt-4 flex flex-col justify-between gap-4 border-b border-[#dadce0] pb-6 dark:border-[#2d2f2a] sm:flex-row sm:items-end">
           <div>
-            <p className="font-mono text-xs uppercase tracking-[0.14em] text-[#1a73e8] dark:text-[#8ab4f8]">
-              Member Portal // Firebase Auth + Firestore
-            </p>
-            <h1 className="mt-2 font-[family-name:var(--font-display)] text-3xl font-bold tracking-tight text-[#202124] dark:text-[#f1f0e9]">
+            <h1 className="font-[family-name:var(--font-display)] text-3xl font-bold tracking-tight text-[#202124] dark:text-[#f1f0e9]">
               {user ? 'Your Member Hub' : 'Join GDGC MSIT as a Member'}
             </h1>
           </div>

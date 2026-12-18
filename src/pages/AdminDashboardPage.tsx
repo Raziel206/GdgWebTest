@@ -7,7 +7,6 @@ import {
   LogOut,
   RefreshCw,
   Search,
-  ShieldCheck,
   X,
 } from 'lucide-react'
 import { Link } from 'react-router-dom'
@@ -180,11 +179,7 @@ export function AdminDashboardPage() {
 
         <div className="mt-4 flex flex-wrap items-end justify-between gap-4 border-b border-[#dadce0] pb-6 dark:border-[#2d2f2a]">
           <div>
-            <p className="inline-flex items-center gap-1.5 font-mono text-xs uppercase tracking-[0.14em] text-[#1e8e3e] dark:text-[#81c995]">
-              <ShieldCheck className="h-4 w-4" />
-              <span>Restricted Access // Admin Console</span>
-            </p>
-            <h1 className="mt-2 font-[family-name:var(--font-display)] text-3xl font-bold tracking-tight text-[#202124] dark:text-[#f1f0e9]">
+            <h1 className="font-[family-name:var(--font-display)] text-3xl font-bold tracking-tight text-[#202124] dark:text-[#f1f0e9]">
               Member Directory &amp; Records
             </h1>
           </div>

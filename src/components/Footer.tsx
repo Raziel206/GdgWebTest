@@ -22,10 +22,6 @@ export function Footer() {
               {CHAPTER_INFO.fullName}. Empowering student developers, designers,
               and problem-solvers at {CHAPTER_INFO.campus}, {CHAPTER_INFO.location}.
             </p>
-            <div className="mt-5 inline-flex items-center gap-2 rounded-full border border-[#dadce0] bg-white px-3 py-1 font-mono text-[11px] text-[#5f6368] dark:border-[#2d2f2a] dark:bg-[#181917] dark:text-[#a1a39b]">
-              <span className="h-2 w-2 rounded-full bg-[#1e8e3e]" />
-              <span>Chapter Active • Firebase Auth &amp; Firestore Connected</span>
-            </div>
           </div>
 
           <div className="md:col-span-3">
@@ -84,8 +80,7 @@ export function Footer() {
 
         <div className="mt-12 flex flex-col gap-3 border-t border-[#dadce0] pt-6 text-xs text-[#5f6368] dark:border-[#2d2f2a] dark:text-[#a1a39b] sm:flex-row sm:items-center sm:justify-between">
           <p>
-            GDG on Campus — Meghnad Saha Institute of Technology, Kolkata. Built
-            with React, TypeScript, Tailwind CSS &amp; Firebase.
+            GDG on Campus — Meghnad Saha Institute of Technology, Kolkata.
           </p>
           <p className="font-mono">
             Google Developer Groups on Campus • Independent Campus Chapter
